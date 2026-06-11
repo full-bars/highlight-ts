@@ -1,4 +1,4 @@
-# 🚀 Highlight Bot (TypeScript Edition)
+# 🚀 Highlight Bot (TypeScript Edition) v1.0.1
 
 A powerful, AI-enhanced Discord notification bot rewritten in TypeScript for better reliability and performance.
 
@@ -21,3 +21,8 @@ A powerful, AI-enhanced Discord notification bot rewritten in TypeScript for bet
 3. Create a `.env` file with `TOKEN` and `GEMINI_API_KEY`.
 4. `npm run build`
 5. `npm start` (or `npm run dev` for development)
+
+## 📝 Changelog
+
+### v1.0.1
+- Add clickable message link to highlight notifications for easier navigation
