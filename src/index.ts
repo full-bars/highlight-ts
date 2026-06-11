@@ -347,11 +347,13 @@ client.on(Events.MessageCreate, async message => {
 
         try {
             const userObj = await client.users.fetch(trackedUserId);
+            const messageLink = `https://discord.com/channels/${message.guild.id}/${message.channel.id}/${message.id}`;
             const embed = new EmbedBuilder()
                 .setColor(0x5865F2)
                 .setAuthor({ name: `In ${message.guild.name} • #${(message.channel as any).name}` })
                 .setDescription(`Highlight: **${triggerKw.keyword}**`)
                 .addFields({ name: message.author.tag, value: message.content.substring(0, 1024) })
+                .addFields({ name: 'Source message', value: `[Jump to message](${messageLink})` })
                 .setTimestamp();
             await userObj.send({ embeds: [embed] });
         } catch (e) {}
