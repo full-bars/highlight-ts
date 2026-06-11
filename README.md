@@ -24,5 +24,4 @@ A powerful, AI-enhanced Discord notification bot rewritten in TypeScript for bet
 
 ## 📝 Changelog
 
-### v1.0.1
-- Add clickable message link to highlight notifications for easier navigation
+See [CHANGELOG.md](CHANGELOG.md) for complete release history and detailed changes.
